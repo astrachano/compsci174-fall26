@@ -2,7 +2,7 @@
 
 You'll create a web app where everyone in class posts the work they made this semester (stories, songs, images and data websites) and reacts to each other's posts. The data is central, each web page is different, you'll create that page with the help of an LLM.
 
-**How it works:** every student has their *own copy* of the website and can redesign it however they like. All the copies read from and write to *one shared database*, so a post made on anyone's site shows up on everyone's.
+**How it works:** every student has their *own copy* of the website and can redesign it however they like. All the copies read from and write to *one shared database*, so a post made on anyone's site shows up on everyone's. 
 
 ```
  your site  ─┐
